@@ -10,6 +10,7 @@ A curated list of jokes, koans, comics, texts, and everything related to program
 - [Texts](#texts)
 - [Comics](#comics)
 - [Jokes](#jokes)
+- [Projects](#projects)
 
 ## Koans
 
@@ -39,3 +40,9 @@ A curated list of jokes, koans, comics, texts, and everything related to program
 
 - [@VishalMalvi_](https://twitter.com/VishalMalvi_) - Twitter
 - [r/ProgrammerHumor/](https://www.reddit.com/r/ProgrammerHumor/) - Reddit
+
+## Projects
+
+- [nocode](https://github.com/kelseyhightower/nocode) - No code is the best way to write secure and reliable applications.
+- [gitfiti](https://github.com/gelstudios/gitfiti) - Abuse your GitHub commit history for the lulz.
+- [TheCommitsBetterRepository](https://github.com/japNslow/TheCommitsBetterRepository) - 800+ empty commits and a bilingual manifesto claiming commit count is the only quality metric.
